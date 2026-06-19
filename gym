@@ -1,0 +1,218 @@
+</style>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel & tourism</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="design.css">
+
+</head>
+<body>
+  <header>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><h1>Power Fit Gym</h1></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarText">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#member">Membership Plans</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#schedule">Schedule</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+</header>
+<section style="background: linear-gradient(rgb(0 105 255 / 63%), rgb(27, 58, 152))">
+        <div class="container"> 
+            <h1 class="display-1 fw-bold mb-3 text-white">Power Fit Gym</h1>
+            <p class="fs-4 text-info mb-4">Our gym has 4000+ satisfied customer. We have latest equiments and affordable plans compared to other gyms.</p>
+  <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="C:\Users\LAB-115\Desktop\External Practical-20260611T062429Z-3-001\External Practical\Images\77.jpeg" class="d-block w-100" alt="..." height = "550px" width="350px">
+      </div>
+      <div class="carousel-item">
+        <img src="C:\Users\LAB-115\Desktop\External Practical-20260611T062429Z-3-001\External Practical\Images\78.jpeg" class="d-block w-100" alt="..." height = "550px" width="350px">
+      </div>
+      <div class="carousel-item">
+        <img src="C:\Users\LAB-115\Desktop\External Practical-20260611T062429Z-3-001\External Practical\Images\79.jpeg" class="d-block w-100" alt="..." height = "550px" width="350px">
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+            <p class="fs-5 text-muted mb-5">with out motto <u>"Health is wealth"</u> we inspire various people join us to regain their Health.
+                <br>we are proud to say that we have an <u><b>98 %</b></u> success rate of our members completeing theier course.</p>
+            <a href="#" class="btn btn-lg btn-gradient px-5 py-3 me-3">Register Now for a free 3 day trial.</a>
+            <hr>
+        </div>
+</section>
+<section id="member" style="background: linear-gradient(rgb(0 105 255 / 63%), rgb(27, 58, 152))">
+<h2 class="text-center display-4 fw-bold mb-5">Membership Plans</h2>
+<img src="C:\Users\LAB-115\Desktop\External Practical-20260611T062429Z-3-001\External Practical\Images\81.jpeg" alt="plans" height = "650px" width="800px" >
+<h2 class="text-center display-4 fw-bold mb-5">Schedule</h2>
+<p class="fs-4 text-info mb-4">our schedule has been designed by world classs trained professionsals.</p>
+<section id="schedule">
+<table align="center" border="1.0" style="background: linear-gradient(rgba(52, 249, 75, 0.63), rgb(151, 214, 25))">
+    <thead>
+        <th colspan="4">Daily workout plan</th>
+    </thead>
+    <tbody>
+        <tr>
+          <td>Day</td>
+          <td>Exercise</td>
+          <td>Body Part</td>
+          <td>Duration</td>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>Streching</td>
+          <td>full body</td>
+          <td>1.30 hr</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>Pull ups & Pushups</td>
+          <td>Back & abs </td>
+          <td>3 hr</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Yoga</td>
+          <td>full body</td>
+          <td>1.30 hr</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>Cardio</td>
+          <td>legs</td>
+          <td>2.30 hr</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Holiday</td>
+          <td>--</td>
+          <td>--</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>Whole Body workout</td>
+          <td>full body</td>
+          <td>3 hr</td>
+        </tr>
+        <tr>
+          <td>Sunday</td>
+          <td>Leg day</td>
+          <td>Legs</td>
+          <td>1 hr</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <td colspan="4"><b>Note :</b>
+        The schedule can be adjusted according to the need by consulting to the respective trainers. </td>
+      </tfoot>    
+</table></section>
+<h2 class="text-center display-4 fw-bold mb-5">Know your Trainers</h2>          
+<div class="card" style="width: 18rem;">
+  <img src="C:\Users\LAB-115\Desktop\External Practical-20260611T062429Z-3-001\External Practical\Images\89.jpeg" class="card-img-top" alt="..." height="150px" width="100px">
+  <div class="card-body">
+    <h5 class="card-title">Mr. Ben</h5>
+    <p class="card-text">specalises in yoga and Streching</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="C:\Users\LAB-115\Desktop\External Practical-20260611T062429Z-3-001\External Practical\Images\90.jpeg" class="card-img-top" alt="..." height="150px" width="100px">
+  <div class="card-body">
+    <h5 class="card-title">Mr. Robert</h5>
+    <p class="card-text">Professional Athlete</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="C:\Users\LAB-115\Desktop\External Practical-20260611T062429Z-3-001\External Practical\Images\82.jpeg" class="card-img-top" alt="..." height="150px" width="100px">
+  <div class="card-body">
+    <h5 class="card-title">Mrs. Helen  </h5>
+    <p class="card-text">specalises in yoga and Streching</p>
+  </div>
+</div>
+<h2 class="text-center display-4 fw-bold mb-5">Session booking <span class="text-primary">Registration</span></h2>          
+  <div class="row justify-content-center">
+  <div class="col-lg-8 bg-dark p-5 rounded shadow">
+    <form>
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Age</label>
+          <input type="number" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Email address</label>
+          <input type="email" class="form-control" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Select </label>
+          <select class="form-select" required>
+            <option selected disabled>Choose a Trainer...</option>
+            <option value="Ben">Ben</option>
+            <option value="Robert">Robert</option>
+            <option value="Buggy">Buggy</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-gradient w-100 mt-3 py-2">Submit Registration</button>
+    </form>
+  </div>
+</div>
+<hr>
+    <section class="py-5 mt-5">
+        <div class="container py-5 text-center">
+            <h4 class="display-4 fw-bold mb-5">Get In <span class="text-primary">Touch</span></h4>
+            
+            <div class="row mb-5">
+                <div class="col-md-4 mb-4">
+                    <div class="bg-dark p-4 rounded h-100">
+                        <i class="fa-solid fa-location-dot fs-2 text-primary mb-3"></i>
+                        <h5>Location</h5>
+                        <p class="text-muted">Power fit gym,netaji square,Nagpur</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="bg-dark p-4 rounded h-100">
+                        <i class="fa-solid fa-envelope fs-2 text-primary mb-3"></i>
+                        <h5>Email</h5>
+                        <p class="text-muted">powergym.xyz@gmail.com</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="bg-dark p-4 rounded h-100">
+                        <i class="fa-regular fa-address-book"></i>
+                        <h5>Phone</h5>
+                        <p class="text-muted">+91 9*********</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</section>
+</body>
+</html>
